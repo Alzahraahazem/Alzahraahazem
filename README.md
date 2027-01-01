@@ -10,6 +10,7 @@
   <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square">
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square">
+  <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat-square">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square">
 </p>
 

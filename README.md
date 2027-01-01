@@ -15,6 +15,6 @@
 
 I build APIs and the databases behind them. I also teach programming and robotics, two years and counting.
 
-Right now I'm finishing UniGate, my A+ graduation project, where I built the API and the database. I'm looking for a junior backend or IT role.
+My A+ graduation project was UniGate, where I built the API and the database. I'm looking for a junior backend or IT role.
 
-<p align="center">Reach me at <a href="mailto:hazemzahraa1@gmail.com">hazemzahraa1@gmail.com</a></p>
+<p align="center">Reach me at <a href="mailto:zahraahazem736@gmail.com">zahraahazem736@gmail.com</a></p>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Alzahraa Hazem - backend developer, ASP.NET Core and C#">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#101F38"/>
+      <stop offset="1" stop-color="#16305A"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#7EE787"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <circle cx="1040" cy="60" r="150" fill="#58A6FF" opacity="0.07"/>
+  <circle cx="1150" cy="260" r="110" fill="#7EE787" opacity="0.06"/>
+  <rect x="64" y="78" width="6" height="144" rx="3" fill="url(#line)"/>
+
+  <text x="96" y="140" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#F0F6FC" letter-spacing="-0.5">Alzahraa Hazem</text>
+  <text x="98" y="180" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="#A9BCD0">Backend developer · ASP.NET Core &amp; C# · IT graduate, Software Development · Cairo</text>
+
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#CFE3FF">
+    <rect x="98" y="203" width="52" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#2E4A73"/>
+    <text x="124" y="225" text-anchor="middle">C#</text>
+
+    <rect x="160" y="203" width="152" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#2E4A73"/>
+    <text x="236" y="225" text-anchor="middle">ASP.NET Core</text>
+
+    <rect x="322" y="203" width="100" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#2E4A73"/>
+    <text x="372" y="225" text-anchor="middle">EF Core</text>
+
+    <rect x="432" y="203" width="132" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#2E4A73"/>
+    <text x="498" y="225" text-anchor="middle">SQL Server</text>
+
+    <rect x="574" y="203" width="62" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#2E4A73"/>
+    <text x="605" y="225" text-anchor="middle">Git</text>
+  </g>
+
+  <text x="1136" y="258" text-anchor="end" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" fill="#6E85A3">github.com/Alzahraahazem</text>
+</svg>
